@@ -17,4 +17,5 @@ dotnet tool install --global dotnet-ef
 
 //ctrl + B
 dotnet ef migrations add InitDb
+dotnet ef database update
 ```
